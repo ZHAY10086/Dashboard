@@ -913,6 +913,11 @@ dashboard.status_effects.level_size=大小
 dashboard.status_effects.level_one=等级 I
 dashboard.status_effects.level_outline=等级描边
 
+# Counting sheep in bed; don't ask
+dashboard.counting_sheep.sleep=去睡觉
+dashboard.counting_sheep.counter=%s 只羊
+dashboard.counting_sheep.enough=够了！
+
 # Bar themes
 dashboard.theme.vanilla=原版
 
@@ -1032,6 +1037,12 @@ dashboard.config.editor.status_effect_pulse_seconds.tooltip=状态效果剩余�
 dashboard.config.other=其他
 dashboard.config.other.tooltip=只能在此处更改的设置
 
+dashboard.config.other.esc_menu_button=Esc 菜单按钮
+dashboard.config.other.esc_menu_button.tooltip=在 Esc 菜单中显示一个打开 HUD 编辑器的按钮
+dashboard.config.other.counting_sheep=数羊
+dashboard.config.other.counting_sheep.tooltip=当你睡不着时
+dashboard.config.other.counting_sheep_chance=数羊概率
+dashboard.config.other.counting_sheep_chance.tooltip=发生的频率，以百分比计
 dashboard.config.other.show_images=显示图片
 dashboard.config.other.show_images.tooltip=显示来自资源包和 config/dashboard/images 文件夹的图片，可用按键切换
 dashboard.config.other.pickup_feed_seconds=物品拾取显示时间
